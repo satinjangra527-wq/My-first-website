@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>गणित प्रीमियम प्लेलिस्ट</title>
+    <style>
+        /* Modern Setup */
+        * { box-sizing: border-box; transition: all 0.4s ease; }
+        
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            background: #f0f4f8; 
+            margin: 0; 
+            padding: 0;
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            min-height: 100vh;
+        }
+
+        /* स्टाइलिश हेडर - बिना किसी ओवरलैप के */
+        .header { 
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%); 
+            color: white; 
+            width: 100%; 
+            padding: 40px 20px 60px 20px; /* नीचे थोड़ी एक्स्ट्रा पैडिंग */
+            text-align: center; 
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            z-index: 10;
+        }
+
+        .header h1 { margin: 0; font-size: 28px; font-weight: 800; }
+
+        .back-btn { 
+            display: inline-block; 
+            margin-top: 15px; 
+            padding: 10px 25px; 
+            background: rgba(255, 255, 255, 0.2); 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: bold; 
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            font-size: 14px;
+        }
+
+        /* मेन कार्ड कंटेनर */
+        .main-content {
+            width: 90%;
+            max-width: 600px;
+            margin: 30px auto; /* यहाँ गैप दिया गया है ताकि ओवरलैप न हो */
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* प्रीमियम गणित कार्ड */
+        .math-card { 
+            background: white; 
+            padding: 40px 25px; 
+            border-radius: 30px; 
+            text-align: center; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05); 
+            border: 1px solid #eef2f6;
+        }
+
+        .icon-box { 
+            width: 70px; 
+            height: 70px; 
+            background: #e8fcf1; 
+            border-radius: 20px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            margin: 0 auto 20px auto; 
+            font-size: 35px;
+            color: #11998e;
+        }
+
+        .math-card h2 { color: #1a1a1a; font-size: 24px; margin-bottom: 12px; }
+        .math-card p { color: #5f6368; font-size: 16px; line-height: 1.6; margin-bottom: 30px; }
+
+        /* YouTube Style Button */
+        .playlist-btn { 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #FF0000; 
+            color: white; 
+            padding: 18px; 
+            text-decoration: none; 
+            border-radius: 20px; 
+            font-size: 18px; 
+            font-weight: 800; 
+            box-shadow: 0 8px 20px rgba(255, 0, 0, 0.2);
+        }
+
+        .playlist-btn:hover { 
+            background: #cc0000;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(255, 0, 0, 0.3);
+        }
+
+        .note { 
+            margin-top: 20px; 
+            font-size: 12px; 
+            color: #9aa0a6; 
+            background: #f8f9fa;
+            display: inline-block;
+            padding: 6px 15px;
+            border-radius: 50px;
+        }
+
+        /* मोबाइल रिस्पॉन्सिव */
+        @media (max-width: 480px) {
+            .header { padding: 40px 15px; }
+            .header h1 { font-size: 22px; }
+            .math-card { padding: 30px 20px; }
+            .playlist-btn { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>📐 गणित (Maths) वन शॉट</h1>
+
+<a href="javascript:void(0);" onclick="window.location.replace('Video_Choose.html');" class="back-btn">⬅ वापस जाएँ</a>
+    </div>
+
+    <div class="main-content">
+        <div class="math-card">
+            <div class="icon-box">📊</div>
+            <h2>संपूर्ण गणित सिलेबस</h2>
+            <p>बोर्ड परीक्षा की तैयारी के लिए गणित के सभी चैप्टर्स की प्लेलिस्ट यहाँ उपलब्ध है।</p>
+            
+            <a href="https://youtube.com/playlist?list=PLcJiYBaxEj827pgCUtdwN36VNpGqyRuTx&si=5ey6QM4FBgg16iKY" target="_blank" class="playlist-btn">
+                ▶ पूरी प्लेलिस्ट देखें
+            </a>
+            
+            <div class="note">✨ यह आपको सीधे YouTube पर ले जाएगा</div>
+        </div>
+    </div>
+
+</body>
+</html>

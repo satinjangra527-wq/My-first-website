@@ -1,0 +1,97 @@
+<style>
+    /* बेसिक सेटिंग */
+    * { 
+        margin: 0; 
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    
+    body { 
+        font-family: 'Arial', sans-serif; 
+        background: #f0f2f5; 
+        text-align: center; 
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .header { 
+        background: #007bff; 
+        color: white; 
+        padding: 25px; 
+        font-size: 26px; 
+        font-weight: bold;
+        width: 100%;
+        margin-bottom: 35px; 
+    }
+
+    /* कंटेनर: बॉक्स को एक के नीचे एक रखने के लिए */
+    .container-vertical { 
+        display: flex;
+        flex-direction: column; 
+        align-items: center; 
+        width: 100%;
+        padding: 10px; 
+    }
+
+    /* बॉक्स स्टाइल: इमोजी और टेक्स्ट एक लाइन में */
+    .box { 
+        display: flex;         /* इमोजी और टेक्स्ट को अगल-बगल लाने के लिए */
+        align-items: center;    /* वर्टिकली सेंटर में रखने के लिए */
+        justify-content: center; /* हॉरिजॉन्टली सेंटर में रखने के लिए */
+        gap: 15px;             /* इमोजी और टेक्स्ट के बीच की दूरी */
+        
+        background: white; 
+        width: 90%;            /* मोबाइल पर नहीं कटेगा */
+        max-width: 450px;      /* डेस्कटॉप पर बॉक्स की चौड़ाई */
+        
+        padding: 40px 20px;    /* बॉक्स की ऊंचाई के लिए पैडिंग */
+        margin-bottom: 25px;   /* बॉक्स के बीच का गैप */
+        
+        border-radius: 15px; 
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+        text-decoration: none; 
+        color: #333; 
+        
+        transition: 0.3s ease; 
+        border-bottom: 6px solid #007bff; /* नीली पट्टी */
+    }
+
+    /* टेक्स्ट और इमोजी का साइज */
+    .box-text {
+        font-weight: bold; 
+        font-size: 22px;      
+        text-transform: uppercase;
+    }
+
+    .box-emoji {
+        font-size: 30px;      
+    }
+
+    /* होवर करने पर बदलाव */
+    .box:hover { 
+        transform: translateY(-5px); 
+        background: #ffffff;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+</style>
+
+<div class="header">Main Menu</div>
+
+<div class="container-vertical">
+    <a href="Science_notes.html" class="box">
+        <span class="box-emoji">📚</span>
+        <span class="box-text">NOTES</span>
+    </a>
+
+    <a href="Video_Choose.html" class="box">
+        <span class="box-emoji">🎥</span>
+        <span class="box-text">ONE SHOT VIDEO</span>
+    </a>
+
+    <a href="privious_year_question_Choose.html" class="box">
+        <span class="box-emoji">📝</span>
+        <span class="box-text">PREVIOUS YEAR QUESTIONS</span>
+    </a>
+</div>

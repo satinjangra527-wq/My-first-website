@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>कंप्यूटर वीडियो - मोबाइल रिस्पॉन्सिव</title>
+    <style>
+        /* यह सेटिंग बॉक्स को किनारों से बाहर जाने से रोकेगी */
+        * { box-sizing: border-box; transition: all 0.3s ease; }
+        
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            background: #f4f7f6; 
+            margin: 0; 
+            padding: 0;
+            overflow-x: hidden; /* साइड स्क्रॉलिंग रोकने के लिए */
+        }
+
+        .header { 
+            background: linear-gradient(135deg, #f1c40f, #f39c12); 
+            color: #333; 
+            padding: 40px 15px; /* मोबाइल के लिए पैडिंग कम की */
+            text-align: center; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+
+        /* ग्रिड में साइड पैडिंग जोड़ी गई है */
+        .video-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 20px; 
+            padding: 25px 15px; /* 15px की साइड पैडिंग किनारों से चिपकने नहीं देगी */
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .video-box { 
+            background: #ffffff; 
+            padding: 20px; 
+            border-radius: 12px; 
+            border-left: 6px solid #f1c40f;
+            text-decoration: none; 
+            color: #2c3e50; 
+            font-weight: 600; 
+            font-size: 17px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            width: 100%; /* यह सुनिश्चित करता है कि बॉक्स ग्रिड के अंदर ही रहे */
+        }
+
+        .video-box:hover { 
+            transform: translateX(5px); /* मोबाइल पर साइड में स्लाइड इफेक्ट */
+            background: #fffdf0;
+        }
+
+        .emoji-span {
+            font-size: 22px;
+            margin-right: 12px;
+            background: #fcf3cf;
+            min-width: 45px;
+            height: 45px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0; /* इमोजी बॉक्स को दबने से रोकता है */
+        }
+
+        .back-link { 
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: white;
+            color: #333;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* छोटे मोबाइल के लिए विशेष सुधार */
+        @media (max-width: 360px) {
+            .video-grid { padding: 15px 10px; }
+            .video-box { font-size: 15px; padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>कंप्यूटर साइंस - वन शॉट वीडियो</h1>
+<a href="javascript:void(0);" onclick="window.location.replace('Video_Choose.html');" f="" class="back-link">⬅ वापस जाएँ</a>
+    </div>
+    
+    <div class="video-grid">
+        <a href="https://youtu.be/Z67al1iRdSA" class="video-box"><span class="emoji-span">🌐</span> नेटवर्किंग (Networking)</a>
+        <a href="https://youtu.be/hSqEhGx6AYo" class="video-box"><span class="emoji-span">📄</span> Basic HTML Element</a>
+        <a href="https://youtu.be/xJgF-wXdWVw" class="video-box"><span class="emoji-span">🖼️</span> Images, Tables & Links</a>
+        <a href="https://youtu.be/fXziZFSGQts" class="video-box"><span class="emoji-span">💬</span> Blockquote Tag</a>
+        <a href="https://youtu.be/Qc1itGefBQc" class="video-box"><span class="emoji-span">🔢</span> Sub and Sup Tag</a>
+        <a href="https://youtu.be/UJe4dwhHBMc" class="video-box"><span class="emoji-span">📝</span> HTML Form Element</a>
+        <a href="https://youtu.be/q95aMqcJIE4" class="video-box"><span class="emoji-span">🎬</span> Embed Audio and Video</a>
+        <a href="https://youtu.be/bclwo0R9ey8" class="video-box"><span class="emoji-span">🎨</span> Cascading Style Sheet (CSS)</a>
+        <a href="https://youtu.be/UBIDSImG6oE" class="video-box"><span class="emoji-span">🛠️</span> HTML and CSS Combined</a>
+        <a href="https://youtu.be/WMjPb8bn_oA" class="video-box"><span class="emoji-span">🛡️</span> साइबर एथिक्स (Cyber Ethics)</a>
+    </div>
+
+</body>
+</html>

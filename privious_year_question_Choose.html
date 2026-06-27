@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>PYQ विषय चयन</title>
+    <style>
+        body { font-family: 'Arial'; background-color: #f4f4f9; text-align: center; margin: 0; padding: 0; }
+        
+        .header { 
+            background: #2c3e50; 
+            color: white; 
+            padding: 40px; 
+            font-size: 26px; 
+            font-weight: bold; 
+            margin-bottom: 30px; 
+        }
+
+        /* सुधार: फ्लेक्स को कॉलम में बदला ताकि बॉक्स एक के नीचे एक आएं */
+        .grid-container { 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            padding: 20px; 
+        }
+        
+        .pyq-card { 
+            display: block; /* ब्लॉक एलिमेंट बनाया */
+            background: white; 
+            width: 85%; /* मोबाइल के लिए सही चौड़ाई */
+            max-width: 300px; 
+            padding: 35px 20px; 
+            margin-bottom: 25px; /* यह बॉक्स के बीच गैप (Gap) बनाएगा */
+            border-radius: 20px; 
+            text-decoration: none; 
+            color: #333; 
+            font-weight: bold; 
+            font-size: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+            transition: 0.3s;
+            border-top: 8px solid #34495e;
+        }
+
+        .pyq-card:hover { transform: translateY(-5px); background: #34495e; color: white; }
+        
+        /* विषय के अनुसार रंग */
+        .sci { border-color: #e67e22; } 
+        .ss { border-color: #9b59b6; } 
+        .hindi { border-color: #d35400; }
+
+        .footer-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding-bottom: 40px;
+            text-decoration: none; 
+            color: #7f8c8d; 
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">📝 पिछले वर्ष के प्रश्न (PYQ) - विषय चुनें</div>
+    
+    <div class="grid-container">
+        <a href="Science_PYQ.html" class="pyq-card sci">🔬 विज्ञान (Science)</a>
+        <a href="Social_science_PYQ.html" class="pyq-card ss">🌍 सामाजिक विज्ञान (S.S.)</a>
+        <a href="Hindi_PYQ.html" class="pyq-card hindi">✍️ हिंदी (Hindi)</a>
+    </div>
+
+<a href="javascript:void(0);" onclick="window.location.replace('main_page.html');" class="footer-link">🏠 मुख्य मेनू पर वापस जाएँ</a>
+</body>
+</html>

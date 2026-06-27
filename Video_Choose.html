@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>विषय चुनें</title>
+    <style>
+        body { font-family: 'Arial'; background-color: #f0f2f5; text-align: center; margin: 0; }
+        .header { background: #34495e; color: white; padding: 30px; font-size: 24px; }
+        .grid-container { display: flex; justify-content: center; gap: 20px; padding: 50px; flex-wrap: wrap; }
+        
+        /* UC ब्राउज़र स्टाइल बॉक्स */
+        .subject-card { 
+            background: white; width: 250px; padding: 40px; border-radius: 15px; 
+            text-decoration: none; color: #333; font-weight: bold; font-size: 22px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: 0.3s;
+            border-bottom: 6px solid #3498db;
+        }
+        .subject-card:hover { transform: translateY(-10px); background: #3498db; color: white; }
+        
+        /* अलग-अलग रंगों के लिए */
+        .sci { border-color: #e74c3c; } 
+        .math { border-color: #27ae60; } 
+        .comp { border-color: #f1c40f; }
+    </style>
+</head>
+<body>
+    <div class="header">विषय का चयन करें</div>
+    <div class="grid-container">
+        <a href="Science_video.html" class="subject-card sci">🔬 विज्ञान (Science)</a>
+        <a href="Math_video.html" class="subject-card math">📐 गणित (Maths)</a>
+        <a href="Computer_video.html" class="subject-card comp">💻 कंप्यूटर (Computer)</a>
+    </div>
+    <br>
+<a href="javascript:void(0);" onclick="window.location.replace('main_page.html');" style="text-decoration:none; color:#7f8c8d;">🏠 मुख्य पृष्ठ पर वापस जाएँ</a>
+</body>
+</html>
